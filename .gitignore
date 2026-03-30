@@ -18,6 +18,7 @@ yarn-error.log*
 # Local env files
 .env*.local
 .env
+.netlify/
 
 # OS files
 .DS_Store
